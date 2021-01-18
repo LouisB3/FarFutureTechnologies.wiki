@@ -2,11 +2,27 @@ Far Future Technologies makes use of several different resources. Some may be fa
 
 ## Enriched Uranium
 
+Enriched Uranium is used directly as a propellant by the X-6 'Clarke' Fission Fragment Rocket Engine. It is also used to produce Fission Particle, Fission Pellets, or Nuclear Salt Water at the nuclear smelter. 
+
+This resource also appears in Near Future Electrical, where it's used as fuel for fission reactors. NFE also provides options for transporting, handling, and manufacturing enriched uranium.
+
 ## Fission Particles
+
+Dispersed fissile dust. Fission Particles are used as a propellant in the X-7 'Asimov' Afterburning Fission Fragment Rocket Engine. They are stored in Fissionables Tanks. They may be produced from Enriched Uranium at the nuclear smelter. 
 
 ## Fission Pellets
 
+Tiny, well-machined charges of nuclear fuel used in nuclear pulse engine systems. Fission Pellets are used as a propellant in two engines:
+* X-20 'Verne' Pulsed Fission Engine
+* A-134NG 'Casaba' Antimatter Catalyzed Microfission Engine
+
+They are stored in the PW x4 Nuclear Pellet Storage Container. They may be produced from Enriched Uranium at the nuclear smelter, or be used to produce Antimatter at the antimatter factory.
+
 ## Lithium
+
+Lithium is used as a propellant in the JP-10 'Impulse' Magneto-Inertial Fusion Engine. 
+
+This resource also appears in Near Future Propulsion, where it is a propellant for magnetoplasmadynamic thrusters. NFP also provides options for storing and manufacturing lithium.
 
 ## Liquid Deuterium
 
