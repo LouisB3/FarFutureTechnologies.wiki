@@ -43,3 +43,10 @@ This resource also appears in CryoTanks, a dependency which provides options for
 Water that contains salts of enriched uranium. Used as a propellant in the X-2 'Heinlein' Nuclear Salt Water Rocket Engine. It is stored in Fissionables Tanks. May be manufactured from Enriched Uranium at the nuclear smelter.
 
 ## Antimatter
+
+A novel resource that costs science instead of funds and requires constant power to store safely. Used as a propellant in three engines:
+* A-134NG 'Casaba' Antimatter Catalyzed Microfission Engine
+* A-7007 'Dirac' Antimatter Initiated Microfusion Engine
+* A-834M 'Frisbee' Antimatter Engine
+
+Antimatter is stored in dedicated containers. It may be produced at the antimatter factory from Liquid Hydrogen or Fission Pellets.
