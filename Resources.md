@@ -26,10 +26,20 @@ This resource also appears in Near Future Propulsion, where it is a propellant f
 
 ## Liquid Deuterium
 
+A cryogenic resource used during fusion. Used as a propellant in several engines, and as a fuel in fusion reactors. Stored in Fusion Fuel Tanks. May be harvested using FFT's atmospheric or exospheric scoops. 
+
 ## Liquid Helium-3
+
+A cryogenic resource used during high-efficiency fusion. Used as a propellant in several engines, and as a fuel in fusion reactors. Stored in Fusion Fuel Tanks. Very expensive. May be harvested using FFT's regolith, atmospheric, or exospheric scoops. 
 
 ## Liquid Hydrogen
 
+A cryogenic resource. Used as a propellant for several engines, typically for afterburner modes. 
+
+This resource also appears in CryoTanks, a dependency which provides options for storing and producing liquid hydrogen. It's also used as fuel for chemical rockets in Cryogenic Engines, and as a propellant for nuclear thermal rockets in Kerbal Atomics.
+
 ## Nuclear Salt Water
+
+Water that contains salts of enriched uranium. Used as a propellant in the X-2 'Heinlein' Nuclear Salt Water Rocket Engine. It is stored in Fissionables Tanks. May be manufactured from Enriched Uranium at the nuclear smelter.
 
 ## Antimatter
